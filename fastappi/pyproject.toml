@@ -1,0 +1,14 @@
+[project]
+name = "fastappi"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "braintrust>=0.4.2",
+    "braintrust-adk>=0.3.1",
+    "fastapi>=0.115.0",
+    "google-adk>=1.18.0",
+    "sqlalchemy>=2.0.45",
+    "uvicorn[standard]>=0.40.0",
+]

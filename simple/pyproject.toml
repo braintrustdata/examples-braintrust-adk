@@ -1,0 +1,11 @@
+[project]
+name = "adk-docto"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "braintrust>=0.4.2",
+    "braintrust-adk>=0.3.1",
+    "google-adk==1.14.1",
+]
